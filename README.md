@@ -19,12 +19,10 @@ A basic REST API developed in Python using Flask.
     pipenv install
 #### Run server:
     pipenv run python dogAPI.py
+    
+# ModuleNotFoundError: No module named 'requests' in Python
+# !!! Make sure your IDE is using the correct Python version
+1. In VSCode, you can press CTRL + Shift + P or (⌘ + Shift + P on Mac) to open the command palette.
 
-## Routes
-Request Type|Path|Action|Parameters|Example
-------------|----|------|----------|-------
-**POST**| /dogs | Add a new dog | name, owner, notes | `curl http://127.0.0.1:5000/dogs -d "name=Fido" -d "owner=Joe Smith" -d "notes=Very nice." -X POST`
-**GET**| /dogs | List all dogs | -- | `curl http://127.0.0.1:5000/dogs`
-**GET**| /dogs/:id | Get details for specific dog | -- | `curl http://127.0.0.1:5000/dogs/dog_1`
-**PUT**| /dogs/:id | Update details for specific dog | name, owner, notes | `curl http://127.0.0.1:5000/dogs/dog_1 -d "owner=Mark Twain" -X PUT`
-**DELETE**| /dogs/:id | Remove a dog | -- | `curl http://127.0.0.1:5000/dogs/dog_1 -X DELETE`
+1.1 Then type "Python select interpreter" in the field.
+1.2 Then Select the correct Python version from the dropdown menu.
